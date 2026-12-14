@@ -127,8 +127,3 @@ Email alerting
 Additional Suricata rule sets
 Automated response scripts
 Performance optimization
-License
-This project is licensed under the MIT License.
-
-Author
-Developed as a personal cybersecurity project for learning and demonstrating practical skills in network security monitoring, intrusion detection, and traffic analysis using open-source security tools.
